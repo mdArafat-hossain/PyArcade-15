@@ -9,7 +9,7 @@ print("Welcome to Quiz Game!".center(50))
 # Constants
 ans_validation = ["a", "b", "c", "d"]
 repetition = []
-
+points = 0
 # Load JSON database
 BASE_DIR = Path(__file__).resolve().parent.parent
 JSON_FILE = BASE_DIR / "DataBase" / "Quiz.json"
@@ -65,10 +65,16 @@ while rounds > 0:
 
     if ans == correct_answer[0].lower():
         print("Correct Answer!")
+        points += 10
     else:
         print("Wrong Answer!")
         print(f"The correct answer is {correct_answer}")
+        points -= 5
 
     # Update repetition list and rounds
     repetition.append(quiz)
     rounds -= 1
+if points > 0:
+    print(f"Total Points : {points}")
+else:
+    print("Total Points : 0")
