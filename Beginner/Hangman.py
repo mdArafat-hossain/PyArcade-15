@@ -26,7 +26,7 @@ while attempts:
     result = "".join(underline)
     print(f"\nWord: {result}")
 
-    user_input = input("Guess a letter: ").lower() 
+    user_input = input("Guess a letter: ").lower().strip() 
     
     #input validation to ensure the user enters a single letter and hasn't guessed it before
     if len(user_input) != 1 or not user_input.isalpha():

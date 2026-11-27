@@ -1,34 +1,74 @@
-#Quiz Game
-import json 
+# Quiz Game
+
+import json
 from pathlib import Path
 from random import choice
 
-ans_validation = ["a", "b", "c", "d"]
-BASE_DIR = Path(__file__).resolve().parent.parent
-json_file = BASE_DIR / "DataBase" / "Quiz.json"
+print("Welcome to Quiz Game!".center(50))
 
-with open(json_file, "r", encoding="utf-8") as file:
+# Constants
+ans_validation = ["a", "b", "c", "d"]
+repetition = []
+
+# Load JSON database
+BASE_DIR = Path(__file__).resolve().parent.parent
+JSON_FILE = BASE_DIR / "DataBase" / "Quiz.json"
+
+#open json file & decode the file using UTF-8 to avoid default encoding mismatches
+with open(JSON_FILE, "r", encoding="utf-8") as file:
     data = json.load(file)
 
-Quiz = data["questions"]
-Quiz = choice(Quiz)
-
-print(Quiz["question"])
-
-for options in Quiz["options"]:
-    print(options, end = " ")
-
-ans = input("Answer: ").lower().strip()
-
+# Input validation
 while True:
-    if ans not in ans_validation:
-        ans = input("Enter a valid answer : ").lower().strip()
-    else: 
+    try:
+        rounds = int(input("How many rounds do you want to play? : "))
+
+        if rounds <= 0:
+            print("Please enter a number greater than 0.")
+            continue
+
+        if rounds > len(data["questions"]):
+            print("Not enough questions available!")
+            continue
+
         break
 
-if ans in Quiz["answer"]:
-   print("Correct Answer")
-else:
-    for option in Quiz["options"]:
-        if option.startswith(Quiz["answer"]):
-            print(f"Wrong answer. The right answer is {option}")
+    except ValueError:
+        print("Invalid input. Please enter a valid integer.")
+
+# Select random questions
+questions = data["questions"]
+
+while rounds > 0:
+    quiz = choice(questions)
+
+    if quiz in repetition:
+        continue
+
+    # Display question and options
+    print("\n" + quiz["question"])
+
+    for option in quiz["options"]:
+        print(option)
+
+    # Take and validate user input
+    while True:
+        ans = input("\nAnswer: ").lower().strip()
+
+        if ans in ans_validation:
+            break
+
+        print("Invalid input! Please enter a, b, c, or d.")
+
+    # Check answer
+    correct_answer = quiz["answer"]
+
+    if ans == correct_answer[0].lower():
+        print("Correct Answer!")
+    else:
+        print("Wrong Answer!")
+        print(f"The correct answer is {correct_answer}")
+
+    # Update repetition list and rounds
+    repetition.append(quiz)
+    rounds -= 1
