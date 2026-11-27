@@ -1,0 +1,20 @@
+beginner
+    1. Guess the number
+    2. Hangman Game
+    3. Quiz Game
+    4. Rock Paper Scissor
+    5. Tic Tac Toe
+
+Intermediate
+    1. Snake Game
+    2. Memory Card Matching 
+    3. 2048 Puzzle 
+    4. Word Search 
+    5. Blackjack Card
+
+Advance
+    1. Chess 
+    2. Maze Solver
+    3. Minesweaper
+    4. Space Invaders
+    5. Tower Defence

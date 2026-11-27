@@ -1,0 +1,204 @@
+{
+   "questions":[
+      {
+         "question":"What is the capital of Bangladesh?",
+         "options":[
+            "a.Dhaka",
+            "Chittagong",
+            "Sylhet",
+            "Khulna"
+         ],
+         "answer":"Dhaka"
+      },
+      {
+         "question":"Which language is commonly used for AI development?",
+         "options":[
+            "a.HTML",
+            "Python",
+            "CSS",
+            "XML"
+         ],
+         "answer":"Python"
+      },
+      {
+         "question":"What is the largest planet in our solar system?",
+         "options":[
+            "a.Earth",
+            "Mars",
+            "Jupiter",
+            "Venus"
+         ],
+         "answer":"Jupiter"
+      },
+      {
+         "question":"Who developed the theory of relativity?",
+         "options":[
+            "a.Isaac Newton",
+            "Albert Einstein",
+            "Galileo",
+            "Nikola Tesla"
+         ],
+         "answer":"Albert Einstein"
+      },
+      {
+         "question":"What is 15 × 4?",
+         "options":[
+            "a.45",
+            "50",
+            "60",
+            "65"
+         ],
+         "answer":"60"
+      },
+      {
+         "question":"Which is the largest ocean?",
+         "options":[
+            "a.Atlantic",
+            "Indian",
+            "Arctic",
+            "Pacific"
+         ],
+         "answer":"Pacific"
+      },
+      {
+         "question":"Which data structure follows FIFO?",
+         "options":[
+            "a.Stack",
+            "Queue",
+            "Tree",
+            "Graph"
+         ],
+         "answer":"Queue"
+      },
+      {
+         "question":"What does CPU stand for?",
+         "options":[
+            "a.Central Processing Unit",
+            "Computer Personal Unit",
+            "Central Program Utility",
+            "Control Processing User"
+         ],
+         "answer":"Central Processing Unit"
+      },
+      {
+         "question":"Which planet is known as the Red Planet?",
+         "options":[
+            "a.Venus",
+            "Mars",
+            "Mercury",
+            "Saturn"
+         ],
+         "answer":"Mars"
+      },
+      {
+         "question":"How many bits are in one byte?",
+         "options":[
+            "a.4",
+            "8",
+            "16",
+            "32"
+         ],
+         "answer":"8"
+      },
+      {
+         "question":"Which company developed Windows?",
+         "options":[
+            "a.Apple",
+            "Google",
+            "Microsoft",
+            "IBM"
+         ],
+         "answer":"Microsoft"
+      },
+      {
+         "question":"What is the chemical symbol of gold?",
+         "options":[
+            "a.Ag",
+            "Au",
+            "Fe",
+            "Cu"
+         ],
+         "answer":"Au"
+      },
+      {
+         "question":"Which keyword defines a function in Python?",
+         "options":[
+            "a.function",
+            "define",
+            "def",
+            "fun"
+         ],
+         "answer":"def"
+      },
+      {
+         "question":"What is the square root of 144?",
+         "options":[
+            "a.10",
+            "11",
+            "12",
+            "14"
+         ],
+         "answer":"12"
+      },
+      {
+         "question":"Which animal is known as the King of the Jungle?",
+         "options":[
+            "a.Tiger",
+            "Elephant",
+            "Lion",
+            "Leopard"
+         ],
+         "answer":"Lion"
+      },
+      {
+         "question":"Which protocol is commonly used for secure websites?",
+         "options":[
+            "a.HTTP",
+            "FTP",
+            "HTTPS",
+            "SMTP"
+         ],
+         "answer":"HTTPS"
+      },
+      {
+         "question":"What is the smallest prime number?",
+         "options":[
+            "a.0",
+            "1",
+            "2",
+            "3"
+         ],
+         "answer":"2"
+      },
+      {
+         "question":"Which gas do plants absorb?",
+         "options":[
+            "a.Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Hydrogen"
+         ],
+         "answer":"Carbon dioxide"
+      },
+      {
+         "question":"Which of these is a relational database?",
+         "options":[
+            "a.MySQL",
+            "HTML",
+            "CSS",
+            "Photoshop"
+         ],
+         "answer":"MySQL"
+      },
+      {
+         "question":"How many continents are there?",
+         "options":[
+            "a.5",
+            "6",
+            "7",
+            "8"
+         ],
+         "answer":"7"
+      }
+   ]
+}
