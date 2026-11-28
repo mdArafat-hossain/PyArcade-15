@@ -7,6 +7,14 @@
 ---------
 7 | 8 | 9
 
+1 = 2 = 3
+1 = 4 = 7
+1 = 5 = 9
+2 = 5 = 8
+3 = 6 = 9
+3 = 5 = 7
+4 = 5 = 6
+7 = 8 = 9
 '''
 values = [" "," "," "," "," "," "," "," "," ",]
 repetition = []
@@ -46,9 +54,9 @@ def input_validation(value):
         except ValueError:
             print("Invalid input. Please enter a valid position.")
 
-
+#main
 board()
-for i in range(8):
+for i in range(4):
     print("Player 1 turn")
     player1 = input_validation("Enter Position (1 to 9) : ") - 1
     values[player1] = "X"
@@ -60,3 +68,5 @@ for i in range(8):
     values[player2] = "O"
     repetition.append(player2 + 1)
     board()
+else:
+    print("Draw")

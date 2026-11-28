@@ -7,6 +7,7 @@ print("Welcome to Rock Paper Scissor Game!".center(50, " "))
 # scissor < rock
 winning_rules = {"rock" : "paper", "paper" : "scissor", "scissor" : "rock"}
 
+
 while True:
     #inital scoring
     score_user = 0
