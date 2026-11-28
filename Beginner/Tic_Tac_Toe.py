@@ -18,7 +18,16 @@
 '''
 values = [" "," "," "," "," "," "," "," "," ",]
 repetition = []
-
+win = [
+    [0, 1, 2],
+    [0, 3, 6],
+    [0, 4, 8],
+    [1, 4, 7],
+    [2, 5, 8],
+    [2, 4, 6],
+    [3, 4, 5],
+    [6, 7, 8]    
+]
 #Tic Tac Toe Board
 def board():
 
@@ -54,19 +63,56 @@ def input_validation(value):
         except ValueError:
             print("Invalid input. Please enter a valid position.")
 
-#main
-board()
-for i in range(4):
-    print("Player 1 turn")
-    player1 = input_validation("Enter Position (1 to 9) : ") - 1
-    values[player1] = "X"
-    repetition.append(player1 + 1)
-    board()
+#check winning Combination
+def winning_combination():
+    for combination in win:
+        a, b, c = combination
 
-    print("Player 2 turn")
-    player2 = input_validation("Enter Position (1 to 9) : ") - 1
-    values[player2] = "O"
-    repetition.append(player2 + 1)
+        if values[a] == values[b] == values[c] and values[a] != " ":
+            return True
+    return False
+
+#main
+while True:
+    player1_points = 0
+    player2_points = 0
+    turns = 0
     board()
-else:
-    print("Draw")
+    for i in range(5):
+        print("Player 1 turn")
+        player1 = input_validation("Enter Position (1 to 9) : ") - 1
+        values[player1] = "X"
+        repetition.append(player1 + 1)
+        board()
+        result = winning_combination()
+        player1_points += 1
+        turns += 1
+
+        if not result and turns < 9:
+            print("Player 2 turn")
+            player2 = input_validation("Enter Position (1 to 9) : ") - 1
+            values[player2] = "O"
+            repetition.append(player2 + 1)
+            board()
+            result = winning_combination()
+            player2_points += 1
+            turns += 1
+
+        if result:
+            if player1_points > player2_points:
+                print("Player 1 wins ")
+                break
+            else:
+                print("Player 2 wins")
+                break
+    else:
+        print("Draw")
+
+    values = [" "," "," "," "," "," "," "," "," ",]
+    repetition = [] 
+
+    #exit choice
+    exit_choice = input("\nPlay Again? (Press N to exit) : ").strip().lower()
+    if (exit_choice == "n"):
+        print("Thank you for playing!\n")
+        break

@@ -1,8 +1,8 @@
 beginner
-    1. Guess the number
-    2. Hangman Game
-    3. Quiz Game
-    4. Rock Paper Scissor
+    1. Guess the number     ✅
+    2. Hangman Game         ✅
+    3. Quiz Game            ✅
+    4. Rock Paper Scissor   ✅
     5. Tic Tac Toe
 
 Intermediate
